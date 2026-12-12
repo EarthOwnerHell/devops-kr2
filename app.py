@@ -1,3 +1,4 @@
+# KR2: Zyuzyukov
 import os
 import socket
 
